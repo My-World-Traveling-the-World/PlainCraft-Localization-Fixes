@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft-localization-fixes",
+  "version": "0.1.0-local",
+  "name": "PlainCraft Localization Fixes",
+  "description": "Adds missing Chinese and English language keys for advancement, item, and tooltip text used by selected local modpack mods.",
+  "authors": [
+    "PlainCraft local"
+  ],
+  "environment": "client",
+  "license": "ARR",
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1"
+  }
+}
