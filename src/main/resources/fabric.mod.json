@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "plaincraft-localization-fixes",
-  "version": "0.1.0-local",
+  "version": "0.2.0-local",
   "name": "PlainCraft Localization Fixes",
-  "description": "Adds missing Chinese and English language keys for advancement, item, and tooltip text used by selected local modpack mods.",
+  "description": "Adds missing advancement, item and tooltip text plus Chinese translations for Atmospheric Fauna.",
   "authors": [
     "PlainCraft local"
   ],
@@ -12,5 +12,11 @@
   "depends": {
     "fabricloader": ">=0.16.0",
     "minecraft": "1.21.1"
+  },
+  "breaks": {
+    "plaincraft_atmospheric_fauna_l10n": "*"
+  },
+  "suggests": {
+    "atmospheric-fauna": "*"
   }
 }
