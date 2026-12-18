@@ -8,7 +8,7 @@
 | 项 | 值 |
 | --- | --- |
 | 部署 jar | `[语言键补丁]plaincraft-localization-fixes-0.1.0-local.jar` |
-| 完整路径 | `D:\minecraft\Plain Craft Launcher 2\.minecraft\versions\【云游四海】WAYFARING\mods\[语言键补丁]plaincraft-localization-fixes-0.1.0-local.jar` |
+| 完整路径 | 整合包客户端 `mods/[语言键补丁]plaincraft-localization-fixes-0.1.0-local.jar` |
 | 字节数 | 24144 |
 | SHA-256 | `a89885be2867845b8efbc2904a19e1ad3375d4b29d997e20c0ebd5c2030bd9e6` |
 | mod id | 见 `src/main/resources/fabric.mod.json` |
